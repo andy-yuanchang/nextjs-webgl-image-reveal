@@ -1,0 +1,22 @@
+{
+  "name": "nextjs-webgl-image-reveal",
+  "version": "1.0.0",
+  "description": "Zero-Three.js raw WebGL GLSL hover image reveal component for React 19 & Next.js with zero idle GPU usage.",
+  "license": "MIT",
+  "author": "Andy Chang",
+  "main": "./src/WebGLImageReveal.tsx",
+  "types": "./src/WebGLImageReveal.tsx",
+  "keywords": [
+    "nextjs",
+    "react",
+    "webgl",
+    "glsl",
+    "shader",
+    "hover-effect",
+    "creative-coding",
+    "zero-dependency"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}
