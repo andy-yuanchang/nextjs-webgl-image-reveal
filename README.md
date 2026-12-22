@@ -2,6 +2,8 @@
 
 Pointer-reactive **WebGL GLSL liquid ripple & chromatic aberration** image hover component for **React 19 & Next.js (App Router)** — built in **raw WebGL with zero Three.js dependency**.
 
+![WebGLImageReveal pointer-reactive liquid ripple & chromatic aberration hover demo](./assets/demo-hover.gif)
+
 > **Live in production:** See this exact shader running inside [**KOMA — WebGL Creative Studio Template**](https://koma-studio-demo.vercel.app)
 
 ---
